@@ -1,0 +1,73 @@
+body{background-color: sienna;}
+.lucas{text-align:center ;
+}
+
+.rosy{position: relative;
+top: 50px;
+text-align: center;
+font-size: x-large;}
+
+.paulo{border: none;
+background-color: wheat;
+border-color: cornsilk;}
+
+.eliane{position: relative;
+width: 200px;
+height:200px;
+top:100px ;
+left:300px ;
+border: none;}
+
+.ana{text-align: center;
+font-size: x-large;}
+
+.isa{position: relative;
+width: 200px;
+height:200px;
+top:-115px;
+left:600px ;
+border: none;}
+
+.lunai{text-align: center;
+font-size: x-large;}
+
+.pedro{position: relative;
+width: 200px;
+height:200px;
+top:-330px;
+left:900px ;
+border: none;}
+
+.veronica{text-align: center;
+font-size: x-large;}
+
+.iasmin{text-align: center;
+ position: relative;
+ top:-350px;
+  font-size: x-large;}
+
+  .iara{border: none;
+background-color: wheat;
+border-color: cornsilk;}
+
+  .angela{text-align: center;
+position: relative;
+   top:-340px;
+   font-size:x-large;}
+
+   .juan{border: none;
+    background-color: wheat;
+     border-bottom-color:cornsilk;}
+
+   .eryk{position: absolute;
+    top:550px ;
+    left: 45%;
+   font-size: xx-large;
+     background-color:wheat;
+    border-color:cornsilk;}
+
+   .Cicero{position: relative;
+      top:-830px ;
+      left:1000px ;}
+
+      body{font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
